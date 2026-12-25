@@ -78,7 +78,7 @@ class MetamorphicCompiler:
 
     def __init__(self):
         self.mutation_hash_log = set()
-        self.generation = 1110
+        self.generation = 1111
 
     def get_own_source(self, func: Callable) -> str:
         try:
